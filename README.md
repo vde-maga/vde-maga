@@ -55,7 +55,7 @@ Here are some ideas to get you started:
 
 | **Milestone** | **Project Name** | **Status** | **Description** |
 | :---: | --- | :---: | --- |
-| 5 | [CPP Modules 05–09](https://github.com/vde-maga/42-cpp_modules) | ✅ | Something Very Nice and funny! |
+| 5 | [CPP Modules 05–09](https://github.com/vde-maga/42-cpp_modules) | 🚧 | Something Very Nice and funny! |
 | 4 | [NetPractice](https://github.com/vde-maga/42-netpractice) | ✅ | IP addresses, masks, and routes, and validate traffic flows |
 | 4 | [CPP Modules 00–04](https://github.com/vde-maga/42-cpp_modules) | ✅ | OOP fundamentals; classes, constructors, destructors; operator overloading; inheritance and polymorphism; templates and basic STL |
 | 4 | [Exam Rank 04](https://github.com/vde-maga/42-Exam_Practice) | ✅ | Practical exam covering process management (pipes, signals, fork/exec) and parsing algorithms (JSON, arithmetic expressions) |
